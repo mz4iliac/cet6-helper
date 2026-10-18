@@ -7,6 +7,10 @@
 - 按官方分值权重估算 **710 分制**总分；
 - 保存成绩历史，随时回看总分、客观题/写译汇总、三块小计和 8 项小分。
 
+**在线使用**：<https://mz4iliac.github.io/cet6-helper/>
+
+**GitHub 仓库**：<https://github.com/mz4iliac/cet6-helper>
+
 > **非官方工具**：本项目与教育部教育考试院及 CET 官方无关。
 >
 > 官方 710 分为常模转换分；本工具是按官方分值权重的**线性估算**，不能替代官方成绩。正式考试不得携带手机进入考场。
@@ -74,6 +78,14 @@
 
 ## 快速开始
 
+### 在线使用
+
+直接访问：
+
+```text
+https://mz4iliac.github.io/cet6-helper/
+```
+
 ### 本地使用
 
 1. 下载或克隆本仓库。
@@ -82,14 +94,12 @@
 
 ### 部署到 GitHub Pages
 
+本仓库已通过 `main` 分支根目录部署到 GitHub Pages。如果你 fork 后重新部署：
+
 1. 在 GitHub 新建仓库，上传本目录（`index.html` 必须在根目录）。
 2. 进入 `Settings → Pages`。
 3. Source 选择 `Deploy from a branch`，Branch 选择 `main` / `(root)`，保存。
-4. 等待 1–2 分钟，访问：
-
-```text
-https://<你的用户名>.github.io/<仓库名>/
-```
+4. 等待 1–2 分钟，访问 `https://<你的用户名>.github.io/<仓库名>/`。
 
 > 本地 `file://` 打开与 GitHub Pages 属不同存储域，原来的计时状态/成绩历史不会自动迁移。部署后是新的独立历史。
 
